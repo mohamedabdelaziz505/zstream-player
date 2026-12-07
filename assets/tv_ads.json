@@ -15,6 +15,22 @@
       "id": "ho5uipk9et",
       "poster_fit": "cover",
       "poster_image_url": "https://raw.githubusercontent.com/mohamedabdelaziz505/zstream-player/main/assets/tv_ads/ho5uipk9et_poster_1796114537354.jpg"
+    },
+    {
+      "id": "houonku2qq",
+      "enabled": true,
+      "label": "Sponsored",
+      "image_fit": "cover",
+      "duration_seconds": 8,
+      "button": "OPEN",
+      "poster_fit": "contain",
+      "title": "",
+      "subtitle": "",
+      "target_url": "",
+      "start_date": "",
+      "end_date": "",
+      "image_url": "https://raw.githubusercontent.com/mohamedabdelaziz505/zstream-player/main/assets/tv_ads/houonku2qq_1796630533422.jpg",
+      "poster_image_url": "https://raw.githubusercontent.com/mohamedabdelaziz505/zstream-player/main/assets/tv_ads/houonku2qq_poster_1796630535931.jpg"
     }
   ]
 }
