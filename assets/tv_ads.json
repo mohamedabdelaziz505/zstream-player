@@ -18,7 +18,7 @@
     },
     {
       "id": "houonku2qq",
-      "enabled": true,
+      "enabled": false,
       "label": "Sponsored",
       "image_fit": "cover",
       "duration_seconds": 8,
